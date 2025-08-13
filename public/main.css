@@ -1,0 +1,38 @@
+#streaming-status {
+    text-transform: uppercase;
+}
+
+#toggle-stream {
+    width: 80vw;
+    padding: 1em;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: 2px solid currentColor;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+
+    display: block;
+    margin: 0 auto;
+
+    border-radius: 12px;
+}
+
+.status.stream-false {
+    color: red;
+}
+
+.status.stream-true {
+    color: green;
+}
+
+.btn.stream-true {
+    background-color: red;
+    color: black;
+}
+
+.btn.stream-false {
+    background-color: green;
+    color: white;
+    border-color: white;
+}

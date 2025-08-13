@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<head>
+<title>BELASIMPLE</title>
+<meta
+  name="viewport"
+  content="width=device-width, initial-scale=1, shrink-to-fit=no"
+/>
+
+<link rel="stylesheet" href="./main.css" />
+</head>
+
+<body>
+<div>
+    <h3>
+        <span>Status: </span>
+        <span id="streaming-status" class="status stream-{{streaming}}">{{streaming}}</span>
+    </h3>
+</div>
+<hr/>
+<div>
+    <h3>
+        <span>SoC temperature: </span>
+        <span id="soc-temp">{{soc-temp}}</span>
+    </h3>
+</div>
+<hr/>
+<div>
+    <label>Pipeline: </label>
+    <select name="pipelines" id="pipelines">
+        {{pipeline-options}}
+    </select>
+</div>
+<hr/>
+<div>
+    <button id="toggle-stream" class="btn stream-{{streaming}}">{{streaming-button}}</button>
+</div>
+<script type="text/javascript" src="./main.js"></script>
+</body>
+</html>
